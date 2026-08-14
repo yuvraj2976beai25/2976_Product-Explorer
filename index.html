@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    
+
+    <h1>Products Explorer</h1>
+
+    <section class="toolbar">
+      <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+      <select id="categorySelect" aria-label="Filter by category">
+        <option value="all">All Categories</option>
+      </select>
+    </section>
+
+    <p id="status" class="status">Loading products...</p>
+    <section id="productsGrid" class="products-grid"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
